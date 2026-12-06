@@ -4,8 +4,6 @@ A Power BI report analysing the spare parts warehouse of a maintenance company: 
 
 The report covers 2,016 service cases, 16 engineers, 977 distinct spare parts and 7 device categories, across roughly 5K spare parts in total (2.9K ordered, 1.7K in stock, 0.3K installed).
 
-![Safety stock by part](5-safety-stock-by-part.jpg)
-
 ## What the report answers
 
 - How many parts are in warranty versus out of warranty (about 1K in, 3K out).
@@ -13,19 +11,27 @@ The report covers 2,016 service cases, 16 engineers, 977 distinct spare parts an
 - How parts move through their lifecycle: ordered, in stock, installed, repaired, transferred, cancelled.
 - Which parts and which months drive demand, and what that means for safety stock.
 
-![Safety stock by month](6-safety-stock-by-month.jpg)
-
 ## Pages
 
 **Cases Details** - case-level view: case number, part code, quantity, part name, device, engineer, month, warranty condition, part status and repair state.
 
+![Cases details](2-cases-details.jpg)
+
 **Overview** - parts in and out of warranty, parts by device, quantity by part condition, top engineers by quantity, and the monthly trend.
+
+![Overview](3-overview.jpg)
 
 **Spare Parts** - quantity by engineer and repair state, by device, and by month.
 
+![Spare parts](4-spare-parts.jpg)
+
 **Safety Stock** - the most consumed part codes, split by part condition.
 
+![Safety stock by part](5-safety-stock-by-part.jpg)
+
 **Safety Stock by Months** - consumption per part code by month and by repair state, which is what the safety stock decision is based on.
+
+![Safety stock by month](6-safety-stock-by-month.jpg)
 
 ## What I did
 
@@ -40,7 +46,7 @@ Power BI Desktop (Power Query, DAX), Excel.
 
 ## About the data
 
-The report was built on real service operations data. This repository only shows aggregated dashboard views. Case-level records, engineer names and the underlying source data are not published here.
+The report was built on real service operations data from a maintenance company. The screenshots are the ones I published on LinkedIn, so they include case-level rows and engineer names. The Power BI file and the underlying source data are not published here.
 
 ---
 
